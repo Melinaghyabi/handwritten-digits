@@ -46,3 +46,8 @@ plt.title(f"Handwritten Digits: {Y[0]}")
 plt.axis("off")
 plt.show()
 # this shows the first image and its correct digit label, 0
+
+# Step8: Display the size of the dataset
+print("Pixel values:", X.nbytes, "bytes")
+print("Labels:", Y.nbytes, "bytes")
+print("Total:", X.nbytes + Y.nbytes, "bytes")
