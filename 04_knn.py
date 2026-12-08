@@ -51,3 +51,19 @@ ConfusionMatrixDisplay.from_predictions(Y_test, Y_pred, cmap = "Blues")
 plt.title("KNN confusion matrix")
 plt.savefig("figures/knn_confusion_matrix.png")
 plt.show()
+
+# showing the misclassified digits
+wrong = (Y_test != Y_pred).nonzero()[0]
+
+if len(wrong) > 0:
+    plt.figure(figsize=(6, 2.5))
+    for i, index in enumerate(wrong):
+        plt.subplot(1, len(wrong), i + 1)
+        plt.imshow(X_test[index].reshape(8, 8), cmap="gray")
+        plt.title(f"True: {Y_test[index]}\nPred: {Y_pred[index]}")
+        plt.axis("off")
+
+    plt.tight_layout()
+    plt.savefig("figures/knn_misclassified.png")
+    plt.show()
+    plt.close()
