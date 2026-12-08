@@ -75,6 +75,7 @@ The model correctly classified 355 of the 360 testing images and incorrectly cla
 
 The KNN's 5 mistakes were two 9s read as a 4 and an 8 and three 8s read as a 1. <br>
 ![KNN confusion matrix](figures/knn_confusion_matrix.png)
+![Images the KNN got wrong](figures/knn_misclassified.png)
 
 ## Second model: Support Vector Machine (SVM)
 
