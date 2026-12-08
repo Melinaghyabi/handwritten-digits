@@ -47,5 +47,5 @@ print("Number of incorrect predictions:", incorrect)
 # rows = the true digit, columns = what the model predicted
 ConfusionMatrixDisplay.from_predictions(Y_test, Y_pred, cmap = "Blues")
 plt.title("KNN confusion matrix")
-plt.savefig("figures/svm_confusion_matrix.png")
+plt.savefig("figures/knn_confusion_matrix.png")
 plt.show()
