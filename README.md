@@ -73,7 +73,8 @@ The model was trained using the training images and evaluated using previously u
 
 The model correctly classified 355 of the 360 testing images and incorrectly classified 5 images.
 
-This result suggests that the 64 pixel features provide useful information for identifying handwritten digits.
+The KNN's 5 mistakes were two 9s read as a 4 and an 8 and three 8s read as a 1.
+![KNN confusion matrix](figures/knn_confusion_matrix.png)
 
 ## Second model: Support Vector Machine (SVM)
 
