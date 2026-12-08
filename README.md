@@ -158,7 +158,7 @@ The SVM performed best (99.17%, 3 mistakes), followed by KNN (98.61%, 5 mistakes
 **Limitation:** results come from a single test set of 360 images. In real mail sorting, even a small error rate means misrouted mail, so uncertain predictions would still need a human check.
 
 ## AI usage:
-I used ChatGPT as a learning assistant. AI assistance included:
+We used ChatGPT as a learning assistant. AI assistance included:
 Explaining the dataset and data analysis techniques. Helping troubleshoot errors and GitHub troubleshooting. And also assisting with grammatical corrections and sentence polishing.
 
-I also used Claude (Anthropic) as a learning assistant for choosing which models and metrics to compare, setting up the Python environment for TensorFlow, and converting the CNN notebook to a Python script.
+We also used Claude (Anthropic) as a learning assistant for choosing which models and metrics to compare, setting up the Python environment for TensorFlow, and converting the CNN notebook to a Python script.
