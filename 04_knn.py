@@ -42,3 +42,10 @@ print("First 10 predctions:", Y_pred[:10])
 # counting incorrect predictions
 incorrect = (Y_test != Y_pred).sum()
 print("Number of incorrect predictions:", incorrect)
+
+# confusion matrix for the KNN
+# rows = the true digit, columns = what the model predicted
+ConfusionMatrixDisplay.from_predictions(Y_test, Y_pred, cmap = "Blues")
+plt.title("KNN confusion matrix")
+plt.savefig("figures/svm_confusion_matrix.png")
+plt.show()
