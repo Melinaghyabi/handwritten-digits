@@ -6,7 +6,8 @@ Melina Ghyabi - Precious Ogundu
 **Dataset name:** Optical Recognition of Handwritten Digits (scikit-learn Digits) <br>
 **Source:** scikit-learn <br>
 **Dataset URL:** https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html <br>
-**Task type:** classification
+**Task type:** classification <br>
+**Dataset size:** 934440 bytes
 
 The dataset contains 1,797 grayscale images representing handwritten digits from 0 to 9. Each image has a resolution of 8×8 pixels, producing 64 numerical features per image. Pixel intensity values range from 0 to 16.
 
@@ -21,7 +22,7 @@ The dataset contains 1,797 grayscale images representing handwritten digits from
 python 01_load_digits.py
 python 02_explore_digits.py
 python 03_visualize_digits.py
-python 04_classify_digits.py
+python 04_knn.py
 python 05_svm.py
 python 06_cnn.py
 ```
