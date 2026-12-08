@@ -147,7 +147,7 @@ All three models classified more than 97% of the test digits correctly. The SVM 
 ## Answering the research questions:
 
 **1. Which digits do the models confuse most often?**
-Reading an 8 as a 1 was the most common mistake: 3 of KNN's 5 mistakes, 3 of the CNN's 9 and 1 of the SVM's 3. The digit 9 was also misread several times (as a 4, 7 or 8). At 8×8 resolution, these digits share similar strokes, which makes them harder to tell apart.
+Reading a 1 as an 8 was the most common mistake: 3 of KNN's 5 mistakes, 3 of the CNN's 9 and 1 of the SVM's 3. The digit 9 was also misread several times (as a 4, 7 or 8). At 8×8 resolution, these digits share similar strokes, which makes them harder to tell apart.
 
 **2. How accurately can a basic model classify unseen digits?**
 Very accurately. The KNN model correctly classified 355 of 360 unseen test images (98.61%), so the 64 pixel values carry enough information to recognize handwritten digits.
