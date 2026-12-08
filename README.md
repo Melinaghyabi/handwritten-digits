@@ -155,8 +155,7 @@ Very accurately. The KNN model correctly classified 355 of 360 unseen test image
 **3. How do KNN, SVM and CNN compare on the same test images?**
 The SVM performed best (99.17%, 3 mistakes), followed by KNN (98.61%, 5 mistakes) and the CNN (97.50%, 9 mistakes). The CNN, the most complex model, overfit the small training set. On tiny 8×8 images, simpler models were enough. The gap between the models is small and comes from one test split, so we do not claim that one model is better in general.
 
-**Limitation:** results come from a single test set of 360 images. In real mail sorting, even a small error rate means misrouted mail, so uncertain predictions would still need a human check.
-
+**Limitation:** The CNN, even though it's a deep learning model, overfit the small training set. On tiny 8×8 images, simpler models were enough and performed better. The gaps between the models are small and come from one test split, so we do not claim that one model is better in general.
 ## AI usage:
 We used ChatGPT as a learning assistant. AI assistance included:
 Explaining the dataset and data analysis techniques. Helping troubleshoot errors and GitHub troubleshooting. And also assisting with grammatical corrections and sentence polishing.
